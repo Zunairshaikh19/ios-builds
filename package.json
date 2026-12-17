@@ -1,7 +1,7 @@
 {
-  "name": "pulse-focus",
+  "name": "ios-app-2",
   "version": "1.0.0",
-  "description": "Pulse Focus built with iOS App Studio",
+  "description": "iOS App 2 built with iOS App Studio",
   "scripts": {
     "build": "echo \"Static web assets ready in www/\""
   },
