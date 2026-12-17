@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Pulse Focus</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="ios-nav">
+      <div class="nav-row">
+        <div>
+          <p class="nav-kicker">TODAY</p>
+          <h1 class="nav-title">Pulse Focus</h1>
+        </div>
+        <button id="reset-btn" class="nav-action" type="button" aria-label="Reset session">Reset</button>
+      </div>
+    </header>
+
+    <main class="content">
+      <section class="tab-panel active" data-panel="timer">
+        <div class="timer-card">
+          <div class="ring-wrap">
+            <svg class="progress-ring" viewBox="0 0 180 180">
+              <circle class="ring-track" cx="90" cy="90" r="78" />
+              <circle id="ring-fill" class="ring-fill" cx="90" cy="90" r="78" />
+            </svg>
+            <div class="ring-center">
+              <span id="timer-display" class="timer-digits">25:00</span>
+              <span id="timer-label" class="timer-sub">Deep Focus</span>
+            </div>
+          </div>
+
+          <div class="preset-row" role="group" aria-label="Duration presets">
+            <button class="preset-btn active" data-minutes="25" type="button">25m</button>
+            <button class="preset-btn" data-minutes="15" type="button">15m</button>
+            <button class="preset-btn" data-minutes="5" type="button">5m Break</button>
+          </div>
+
+          <button id="toggle-timer-btn" class="primary-cta" type="button">Start Focus</button>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-tile">
+            <span class="stat-label">Completed</span>
+            <strong id="sessions-count" class="stat-value">0</strong>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-label">Minutes</span>
+            <strong id="minutes-count" class="stat-value">0</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="tab-panel" data-panel="tasks">
+        <form id="task-form" class="task-form">
+          <input id="task-input" type="text" placeholder="Add a focus task..." maxlength="80" autocomplete="off" />
+          <button type="submit" class="add-btn">Add</button>
+        </form>
+        <ul id="task-list" class="inset-list"></ul>
+      </section>
+    </main>
+
+    <nav class="ios-tabbar" aria-label="Primary tabs">
+      <button class="tab-btn active" data-tab="timer" type="button">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2"/><path d="M9 2h6"/></svg>
+        <span>Focus</span>
+      </button>
+      <button class="tab-btn" data-tab="tasks" type="button">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        <span>Tasks</span>
+      </button>
+    </nav>
+  </div>
+  <script src="./app.js"></script>
+</body>
+</html>

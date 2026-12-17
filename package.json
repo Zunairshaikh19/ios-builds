@@ -1,0 +1,15 @@
+{
+  "name": "pulse-focus",
+  "version": "1.0.0",
+  "description": "Pulse Focus built with iOS App Studio",
+  "scripts": {
+    "build": "echo \"Static web assets ready in www/\""
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.2.0",
+    "@capacitor/ios": "^6.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0"
+  }
+}

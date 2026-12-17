@@ -1,0 +1,9 @@
+{
+  "appId": "com.studio.pulsefocus",
+  "appName": "Pulse Focus",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "ios": {
+    "contentInset": "always"
+  }
+}
